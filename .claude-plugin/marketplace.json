@@ -1,0 +1,36 @@
+{
+  "name": "cc-plugins",
+  "owner": {
+    "name": "Henrique Winckler",
+    "email": "[email protected]"
+  },
+  "metadata": {
+    "description": "Claude Code plugins marketplace with productivity tools and examples",
+    "version": "1.0.0",
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "hello-world",
+      "source": "./plugins/hello-world",
+      "description": "Simple Hello World plugin demonstrating Claude Code plugin structure",
+      "version": "1.0.0",
+      "author": {
+        "name": "Henrique Winckler"
+      },
+      "keywords": ["example", "demo", "hello-world"],
+      "category": "examples"
+    },
+    {
+      "name": "lecom-git-commit",
+      "source": "./plugins/lecom-git-commit",
+      "description": "Git commit helper following LECOM standards with automatic CARD-ID extraction from branch name",
+      "version": "1.0.0",
+      "author": {
+        "name": "Henrique Winckler"
+      },
+      "keywords": ["git", "commit", "lecom", "standards", "automation"],
+      "category": "productivity"
+    }
+  ]
+}

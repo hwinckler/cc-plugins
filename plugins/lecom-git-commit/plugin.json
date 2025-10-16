@@ -1,0 +1,13 @@
+{
+  "name": "lecom-git-commit",
+  "version": "1.0.0",
+  "description": "Git commit helper following LECOM standards with automatic CARD-ID extraction from branch name",
+  "author": {
+    "name": "LECOM DevTools Team",
+    "email": "[email protected]"
+  },
+  "keywords": ["git", "commit", "lecom", "standards"],
+  "license": "MIT",
+  "commands": "./commands/",
+  "agents": "./agents/"
+}
